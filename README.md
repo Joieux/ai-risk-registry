@@ -1,0 +1,47 @@
+# AI Risk Registry
+### Governance · risk assessment · treatment tracking · executive reporting
+
+A portfolio demonstration of a lightweight AI governance risk system of record, designed for a fictional generative AI customer-support agent. The goal is to turn a risk assessment into accountable mitigation and review actions without requiring a dedicated GRC platform.
+
+**Example dashboard:** 12 active risks · 13.9/25 average risk score · 4 critical · 6 high · 2 moderate.
+
+## Deliverables
+
+| File | Purpose |
+| --- | --- |
+| [Excel risk registry](AI%20Risk%20Registry%20-%20Portfolio%20Edition.xlsx) | Editable risk register, live dashboard, beginner guide, review log |
+| [One-page case study](AI%20Risk%20Registry%20-%20Portfolio%20Case%20Study.pdf) | Portfolio overview of the problem, design, method, and results |
+
+## Workflow
+
+1. **Identify:** assign a stable risk ID, describe the risk and its consequences, and rate likelihood and impact from 1 to 5.
+2. **Assess:** multiply likelihood × impact to calculate a current risk score from 1 to 25.
+3. **Treat:** assign an accountable owner, specify a mitigation plan, and set a review date.
+4. **Monitor:** use the dashboard's 5×5 heatmap, score distribution, and ranked priority queue to focus attention; investigate overdue and incomplete records.
+5. **Review:** record assessment changes and supporting evidence in the review log. Record acceptance or closure evidence rather than assuming risk has disappeared.
+
+### Risk scoring
+
+| Score | Priority |
+| --- | --- |
+| 1–4 | Low |
+| 5–9 | Moderate |
+| 10–15 | High |
+| 16–25 | Critical |
+
+The active-risk average excludes closed and invalid/unscored entries. Accepted risks remain in view. Scores reflect recorded assessments, not independently validated residual risk. Sample records are synthetic; the workbook is not a compliance certification or automated audit trail.
+
+## Getting started
+
+Open the workbook in Excel and read **Start Here**. Edit the sample records or replace them with your own authorized records. Keep the headings and formula columns intact, use the drop-downs, record supporting evidence, and refresh review dates routinely. The template has 250 preformatted risk rows.
+
+## Governance references
+
+The design is informed by the NIST AI Risk Management Framework and the Generative AI Profile, not a claim of full conformance:
+
+- [NIST AI RMF 1.0](https://doi.org/10.6028/NIST.AI.100-1)
+- [NIST AI 600-1, Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+
+## Portfolio context
+
+Joyce Johnson — AI governance and GRC engineering portfolio. This AI-assisted demonstration uses a fictional system and fictional owner roles; no live organizational data, real audit results, or production compliance claims are included.
