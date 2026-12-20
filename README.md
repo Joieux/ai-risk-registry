@@ -9,7 +9,7 @@ A portfolio demonstration of a lightweight AI governance risk system of record, 
 
 | File | Purpose |
 | --- | --- |
-| [Excel risk registry](AI%20Risk%20Registry%20-%20Portfolio%20Edition.xlsx) | Editable risk register, live dashboard, beginner guide, review log |
+| [Excel risk registry](AI%20Risk%20Registry%20-%20Portfolio%20Edition.xlsx) | Editable risk register, live dashboard, beginner guide, review log and linked RACI matrix |
 | [One-page case study](AI%20Risk%20Registry%20-%20Portfolio%20Case%20Study.pdf) | Portfolio overview of the problem, design, method, and results |
 
 ## Workflow
@@ -34,6 +34,19 @@ The active-risk average excludes closed and invalid/unscored entries. Accepted r
 ## Getting started
 
 Open the workbook in Excel and read **Start Here**. Edit the sample records or replace them with your own authorized records. Keep the headings and formula columns intact, use the drop-downs, record supporting evidence, and refresh review dates routinely. The template has 250 preformatted risk rows.
+
+## RACI accountability matrix
+
+The fifth worksheet, **RACI Matrix**, connects the existing risks to twelve stakeholder roles by stable Risk ID. The sample contains all twelve risk records with proposed assignments:
+
+- **R — Responsible:** performs the mitigation or control work.
+- **A — Accountable:** owns the decision and approves the treatment; exactly one per risk, matching the registry's assigned owner.
+- **C — Consulted:** supplies specialist or dependent-team input.
+- **I — Informed:** receives status updates and decisions.
+
+Select a Risk ID, assign letters from the dropdown, and check the coverage metrics. The worksheet pulls the risk name, current score, owner and status from the register, even when rows are reordered. It flags missing/duplicate IDs, absent or multiple accountable roles, missing responsible roles, invalid letters and accountable-owner mismatches. A green Ready result means the assignment structure is valid, not that the risk has been accepted or treated.
+
+The example has 12 ready assignments and no unassigned registry risks. Replace the proposed roles with your actual operating model and record approvals in the review log. The [RACI assignments CSV](examples/raci_assignments.csv) is a static snapshot of the demo matrix for downstream processing.
 
 ## Governance references
 

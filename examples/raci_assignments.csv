@@ -1,0 +1,13 @@
+risk_id,Privacy Lead,Security Lead,AI Product Owner,Application Security Lead,AI Governance Lead,Responsible AI Lead,ML Operations Lead,GRC Lead,Vendor Risk Lead,Legal Lead,Data Governance Lead,Incident Response Lead
+AI-001,A,C,,,,,,I,,C,R,
+AI-002,,A,C,R,,,C,I,,,,
+AI-003,,,A,,C,C,R,I,,,,
+AI-004,,C,C,A,,,R,I,,,,
+AI-005,,,R,,A,C,,I,,C,,
+AI-006,,,R,,C,A,,I,,C,,
+AI-007,,C,C,R,,,A,I,,,,
+AI-008,,,I,,C,,R,A,,,,C
+AI-009,,C,,,,,R,I,A,C,,
+AI-010,C,,R,,,,,I,,A,C,
+AI-011,C,,,,,,R,I,,C,A,
+AI-012,,R,,C,C,,,I,,,,A
