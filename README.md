@@ -45,3 +45,7 @@ The design is informed by the NIST AI Risk Management Framework and the Generati
 ## Portfolio context
 
 Joyce Johnson — AI governance and GRC engineering portfolio. This AI-assisted demonstration uses a fictional system and fictional owner roles; no live organizational data, real audit results, or production compliance claims are included.
+
+## Generate a portable heatmap
+
+The [sample active-risk CSV](examples/active_risks.csv) is an export of the twelve fictional risk records, ready for the companion [AI Risk Matrix Generator](https://github.com/Joieux/ai-risk-matrix-generator). To export new records, copy the active, validly rated rows to a separate CSV with headings `risk_id,title,likelihood,impact,owner` (optional context columns can follow). Keep IDs unique and exclude closed risks for a like-for-like dashboard comparison. The CSV is a snapshot, not a live sync; refresh it after edits.
