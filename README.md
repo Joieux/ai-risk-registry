@@ -55,10 +55,18 @@ The design is informed by the NIST AI Risk Management Framework and the Generati
 - [NIST AI RMF 1.0](https://doi.org/10.6028/NIST.AI.100-1)
 - [NIST AI 600-1, Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
 
-## Portfolio context
+## Scope and limitations
 
-Joyce Johnson — AI governance and GRC engineering portfolio. This AI-assisted demonstration uses a fictional system and fictional owner roles; no live organizational data, real audit results, or production compliance claims are included.
+Authored portfolio template for Joyce Johnson. Development was AI-assisted. All sample systems, risk assessments and stakeholder roles are fictional. No actual control effectiveness, approval, audit results or certification is claimed.
 
 ## Generate a portable heatmap
 
 The [sample active-risk CSV](examples/active_risks.csv) is an export of the twelve fictional risk records, ready for the companion [AI Risk Matrix Generator](https://github.com/Joieux/ai-risk-matrix-generator). To export new records, copy the active, validly rated rows to a separate CSV with headings `risk_id,title,likelihood,impact,owner` (optional context columns can follow). Keep IDs unique and exclude closed risks for a like-for-like dashboard comparison. The CSV is a snapshot, not a live sync; refresh it after edits.
+
+## Related projects
+
+- [AI release policy gate](https://github.com/Joieux/ai-policy-as-code)
+- [Continuous AI control monitoring](https://github.com/Joieux/ai-compliance-as-code)
+- [Evidence-to-remediation workflow](https://github.com/Joieux/ai-grc-remediation-engine)
+- [AI risk registry and RACI matrix](https://github.com/Joieux/ai-risk-registry)
+- [AI risk assessment matrix generator](https://github.com/Joieux/ai-risk-matrix-generator)
