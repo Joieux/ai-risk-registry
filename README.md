@@ -57,7 +57,7 @@ The design is informed by the NIST AI Risk Management Framework and the Generati
 
 ## Scope and limitations
 
-Authored portfolio template for Joyce Johnson. Development was AI-assisted. All sample systems, risk assessments and stakeholder roles are fictional. No actual control effectiveness, approval, audit results or certification is claimed.
+Authored portfolio template for Joyce Johnson. All sample systems, risk assessments and stakeholder roles are fictional. No actual control effectiveness, approval, audit results or certification is claimed.
 
 ## Generate a portable heatmap
 
