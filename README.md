@@ -61,12 +61,12 @@ Authored portfolio template for Joyce Johnson. Development was AI-assisted. All 
 
 ## Generate a portable heatmap
 
-The [sample active-risk CSV](examples/active_risks.csv) is an export of the twelve fictional risk records, ready for the companion [AI Risk Matrix Generator](https://github.com/Joieux/ai-risk-matrix-generator). To export new records, copy the active, validly rated rows to a separate CSV with headings `risk_id,title,likelihood,impact,owner` (optional context columns can follow). Keep IDs unique and exclude closed risks for a like-for-like dashboard comparison. The CSV is a snapshot, not a live sync; refresh it after edits.
+The [sample active-risk CSV](examples/active_risks.csv) is an export of the twelve fictional risk records, ready for the companion [AI Risk Matrix Generator](https://github.com/Joieux/ai-risk-matrix-portfolio). To export new records, copy the active, validly rated rows to a separate CSV with headings `risk_id,title,likelihood,impact,owner` (optional context columns can follow). Keep IDs unique and exclude closed risks for a like-for-like dashboard comparison. The CSV is a snapshot, not a live sync; refresh it after edits.
 
 ## Related projects
 
-- [AI release policy gate](https://github.com/Joieux/ai-policy-as-code)
+- [AI release policy gate](https://github.com/Joieux/ai-policy-as-code-portfolio)
 - [Continuous AI control monitoring](https://github.com/Joieux/ai-compliance-as-code)
 - [Evidence-to-remediation workflow](https://github.com/Joieux/ai-grc-remediation-engine)
 - [AI risk registry and RACI matrix](https://github.com/Joieux/ai-risk-registry)
-- [AI risk assessment matrix generator](https://github.com/Joieux/ai-risk-matrix-generator)
+- [AI risk assessment matrix generator](https://github.com/Joieux/ai-risk-matrix-portfolio)
