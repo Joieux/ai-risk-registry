@@ -39,10 +39,10 @@ Open the workbook in Excel and read **Start Here**. Edit the sample records or r
 
 The fifth worksheet, **RACI Matrix**, connects the existing risks to twelve stakeholder roles by stable Risk ID. The sample contains all twelve risk records with proposed assignments:
 
-- **R — Responsible:** performs the mitigation or control work.
-- **A — Accountable:** owns the decision and approves the treatment; exactly one per risk, matching the registry's assigned owner.
-- **C — Consulted:** supplies specialist or dependent-team input.
-- **I — Informed:** receives status updates and decisions.
+- **R (Responsible):** performs the mitigation or control work.
+- **A (Accountable):** owns the decision and approves the treatment; exactly one per risk, matching the registry's assigned owner.
+- **C (Consulted):** supplies specialist or dependent-team input.
+- **I (Informed):** receives status updates and decisions.
 
 Select a Risk ID, assign letters from the dropdown, and check the coverage metrics. The worksheet pulls the risk name, current score, owner and status from the register, even when rows are reordered. It flags missing/duplicate IDs, absent or multiple accountable roles, missing responsible roles, invalid letters and accountable-owner mismatches. A green Ready result means the assignment structure is valid, not that the risk has been accepted or treated.
 
