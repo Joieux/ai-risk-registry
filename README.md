@@ -1,4 +1,7 @@
 # AI Risk Registry
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-155142.svg)](LICENSE)
+
 ### Governance · risk assessment · treatment tracking · executive reporting
 
 A portfolio demonstration of a lightweight AI governance risk system of record, designed for a fictional generative AI customer-support agent. The goal is to turn a risk assessment into accountable mitigation and review actions without requiring a dedicated GRC platform.
