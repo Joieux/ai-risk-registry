@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<defs><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;}</style></defs>
+<rect width="1200" height="640" fill="#F6F7F4"/>
+<rect x="0" y="0" width="1200" height="86" fill="#0F2537"/>
+<text x="44" y="34" fill="#7DD3C0" font-size="12" font-weight="700" letter-spacing="1.4">AI RISK REGISTRY  ·  WORKSHEET 5</text>
+<text x="44" y="64" fill="#FFFFFF" font-size="26" font-weight="700">Linked 12-Role RACI Accountability Matrix</text>
+<text x="1156" y="52" text-anchor="end" fill="#B4C3CC" font-size="13">12 Ready  ·  0 Unassigned  ·  0 Mismatches</text>
+<rect x="44" y="108" width="1112" height="490" rx="12" fill="#FFFFFF" stroke="#D5DDD8" stroke-width="1.2"/>
+<rect x="64" y="128" width="24" height="22" rx="5" fill="#E3EEF7"/>
+<text x="76" y="143" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<text x="96" y="143" fill="#3A4C55" font-size="12">Responsible</text>
+<rect x="194" y="128" width="24" height="22" rx="5" fill="#FBEAEA"/>
+<text x="206" y="143" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<text x="226" y="143" fill="#3A4C55" font-size="12">Accountable (exactly 1)</text>
+<rect x="389" y="128" width="24" height="22" rx="5" fill="#FDF1E6"/>
+<text x="401" y="143" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<text x="421" y="143" fill="#3A4C55" font-size="12">Consulted</text>
+<rect x="519" y="128" width="24" height="22" rx="5" fill="#E6F4EF"/>
+<text x="531" y="143" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<text x="551" y="143" fill="#3A4C55" font-size="12">Informed</text>
+<text x="68" y="178" fill="#51636C" font-size="10" font-weight="700">RISK ID</text>
+<text x="186" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">Privacy</text>
+<text x="262" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">Security</text>
+<text x="338" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">AI Product</text>
+<text x="414" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">AppSec</text>
+<text x="490" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">AI Gov.</text>
+<text x="566" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">Resp. AI</text>
+<text x="642" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">ML Ops</text>
+<text x="718" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">GRC</text>
+<text x="794" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">Vendor</text>
+<text x="870" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">Legal</text>
+<text x="946" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">Data Gov.</text>
+<text x="1022" y="178" fill="#101E26" font-size="11" font-weight="700" text-anchor="middle">IR</text>
+<text x="1106" y="178" fill="#51636C" font-size="10" font-weight="700" text-anchor="middle">CHECK</text>
+<line x1="64" y1="188" x2="1136" y2="188" stroke="#D5DDD8" stroke-width="1.2"/>
+<text x="68" y="216" fill="#0E3A5D" font-size="11" font-weight="700">AI-001</text>
+<rect x="172" y="202" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="186" y="216" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="248" y="202" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="262" y="216" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="704" y="202" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="216" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="856" y="202" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="870" y="216" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="932" y="202" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="946" y="216" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="1080" y="202" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="216" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<rect x="64" y="228" width="1072" height="29" fill="#F9FAF8"/>
+<text x="68" y="247" fill="#0E3A5D" font-size="11" font-weight="700">AI-002</text>
+<rect x="248" y="233" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="262" y="247" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="324" y="233" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="338" y="247" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="400" y="233" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="414" y="247" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="628" y="233" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="642" y="247" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="704" y="233" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="247" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="1080" y="233" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="247" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<text x="68" y="278" fill="#0E3A5D" font-size="11" font-weight="700">AI-003</text>
+<rect x="324" y="264" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="338" y="278" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="476" y="264" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="490" y="278" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="552" y="264" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="566" y="278" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="628" y="264" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="642" y="278" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="704" y="264" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="278" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="1080" y="264" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="278" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<rect x="64" y="290" width="1072" height="29" fill="#F9FAF8"/>
+<text x="68" y="309" fill="#0E3A5D" font-size="11" font-weight="700">AI-004</text>
+<rect x="248" y="295" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="262" y="309" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="324" y="295" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="338" y="309" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="400" y="295" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="414" y="309" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="628" y="295" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="642" y="309" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="704" y="295" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="309" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="1080" y="295" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="309" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<text x="68" y="340" fill="#0E3A5D" font-size="11" font-weight="700">AI-005</text>
+<rect x="324" y="326" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="338" y="340" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="476" y="326" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="490" y="340" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="552" y="326" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="566" y="340" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="704" y="326" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="340" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="856" y="326" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="870" y="340" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="1080" y="326" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="340" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<rect x="64" y="352" width="1072" height="29" fill="#F9FAF8"/>
+<text x="68" y="371" fill="#0E3A5D" font-size="11" font-weight="700">AI-006</text>
+<rect x="324" y="357" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="338" y="371" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="476" y="357" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="490" y="371" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="552" y="357" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="566" y="371" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="704" y="357" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="371" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="856" y="357" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="870" y="371" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="1080" y="357" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="371" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<text x="68" y="402" fill="#0E3A5D" font-size="11" font-weight="700">AI-007</text>
+<rect x="248" y="388" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="262" y="402" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="324" y="388" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="338" y="402" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="400" y="388" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="414" y="402" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="628" y="388" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="642" y="402" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="704" y="388" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="402" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="1080" y="388" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="402" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<rect x="64" y="414" width="1072" height="29" fill="#F9FAF8"/>
+<text x="68" y="433" fill="#0E3A5D" font-size="11" font-weight="700">AI-008</text>
+<rect x="324" y="419" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="338" y="433" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="476" y="419" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="490" y="433" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="628" y="419" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="642" y="433" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="704" y="419" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="718" y="433" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="1008" y="419" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="1022" y="433" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="1080" y="419" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="433" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<text x="68" y="464" fill="#0E3A5D" font-size="11" font-weight="700">AI-009</text>
+<rect x="248" y="450" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="262" y="464" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="628" y="450" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="642" y="464" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="704" y="450" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="464" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="780" y="450" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="794" y="464" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="856" y="450" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="870" y="464" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="1080" y="450" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="464" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<rect x="64" y="476" width="1072" height="29" fill="#F9FAF8"/>
+<text x="68" y="495" fill="#0E3A5D" font-size="11" font-weight="700">AI-010</text>
+<rect x="172" y="481" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="186" y="495" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="324" y="481" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="338" y="495" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="704" y="481" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="495" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="856" y="481" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="870" y="495" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="932" y="481" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="946" y="495" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="1080" y="481" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="495" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<text x="68" y="526" fill="#0E3A5D" font-size="11" font-weight="700">AI-011</text>
+<rect x="172" y="512" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="186" y="526" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="628" y="512" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="642" y="526" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="704" y="512" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="526" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="856" y="512" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="870" y="526" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="932" y="512" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="946" y="526" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="1080" y="512" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="526" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<rect x="64" y="538" width="1072" height="29" fill="#F9FAF8"/>
+<text x="68" y="557" fill="#0E3A5D" font-size="11" font-weight="700">AI-012</text>
+<rect x="248" y="543" width="28" height="20" rx="5" fill="#E3EEF7"/>
+<text x="262" y="557" fill="#0E3A5D" font-size="11" font-weight="700" text-anchor="middle">R</text>
+<rect x="400" y="543" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="414" y="557" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="476" y="543" width="28" height="20" rx="5" fill="#FDF1E6"/>
+<text x="490" y="557" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle">C</text>
+<rect x="704" y="543" width="28" height="20" rx="5" fill="#E6F4EF"/>
+<text x="718" y="557" fill="#155142" font-size="11" font-weight="700" text-anchor="middle">I</text>
+<rect x="1008" y="543" width="28" height="20" rx="5" fill="#FBEAEA"/>
+<text x="1022" y="557" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle">A</text>
+<rect x="1080" y="543" width="52" height="20" rx="10" fill="#E6F4EF"/>
+<text x="1106" y="557" fill="#155142" font-size="10" font-weight="700" text-anchor="middle">Ready</text>
+<text x="44" y="620" fill="#51636C" font-size="11">Snapshot from examples/raci_assignments.csv  ·  Auto-validates missing/duplicate IDs, single Accountable owner, and Responsible coverage</text>
+</svg>

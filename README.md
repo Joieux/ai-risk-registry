@@ -5,6 +5,20 @@ A portfolio demonstration of a lightweight AI governance risk system of record, 
 
 **Example dashboard:** 12 active risks · 13.9/25 average risk score · 4 critical · 6 high · 2 moderate.
 
+## Visual Previews
+
+### Executive Dashboard & 5x5 Risk Heatmap
+![AI Risk Registry Executive Dashboard and 5x5 Risk Heatmap](docs/screenshots/dashboard.svg)
+
+### Linked 12-Role RACI Accountability Matrix
+![Linked 12-Role RACI Accountability Matrix](docs/screenshots/raci-matrix.svg)
+
+<details>
+<summary><strong>Preview: One-Page Case Study PDF</strong></summary>
+<br/>
+<img src="docs/screenshots/case-study.png" alt="AI Risk Registry One-Page Case Study PDF preview" width="100%" />
+</details>
+
 ## Deliverables
 
 | File | Purpose |
